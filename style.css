@@ -1,0 +1,427 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+
+    background: #f5f0e8;
+
+    color: #2c241f;
+
+    line-height: 1.6;
+}
+
+
+/* HEADER */
+
+header {
+
+    position: fixed;
+
+    top: 0;
+
+    width: 100%;
+
+    z-index: 1000;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 22px 8%;
+
+    background: rgba(245,240,232,0.92);
+
+    backdrop-filter: blur(10px);
+
+    border-bottom: 1px solid #ddd3c5;
+
+}
+
+header h2 {
+
+    letter-spacing: 3px;
+
+}
+
+nav {
+
+    display: flex;
+
+    gap: 25px;
+
+}
+
+nav a {
+
+    color: #2c241f;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+}
+
+
+/* HERO */
+
+.hero {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 120px 8%;
+
+    background:
+
+        linear-gradient(
+            rgba(0,0,0,0.35),
+            rgba(0,0,0,0.45)
+        ),
+
+        url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0");
+
+    background-size: cover;
+
+    background-position: center;
+
+    color: white;
+
+}
+
+.hero-content {
+
+    max-width: 700px;
+
+}
+
+.subtitle {
+
+    letter-spacing: 5px;
+
+    font-size: 13px;
+
+    margin-bottom: 20px;
+
+}
+
+.hero h1 {
+
+    font-size: clamp(50px, 7vw, 90px);
+
+    line-height: 1;
+
+    margin-bottom: 30px;
+
+}
+
+.hero p {
+
+    font-size: 19px;
+
+    max-width: 550px;
+
+    margin-bottom: 35px;
+
+}
+
+
+/* BUTTON */
+
+.button {
+
+    display: inline-block;
+
+    padding: 15px 30px;
+
+    background: #a33d2f;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-family: Arial, sans-serif;
+
+    font-weight: bold;
+
+    border-radius: 3px;
+
+    transition: 0.3s;
+
+}
+
+.button:hover {
+
+    transform: translateY(-3px);
+
+}
+
+
+/* SECTIONS */
+
+section {
+
+    padding: 110px 8%;
+
+    text-align: center;
+
+}
+
+section h2 {
+
+    font-size: 48px;
+
+    margin-bottom: 40px;
+
+}
+
+.section-label {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 12px;
+
+    letter-spacing: 4px;
+
+    color: #a33d2f;
+
+    margin-bottom: 12px;
+
+}
+
+
+/* ABOUT */
+
+.about-text {
+
+    max-width: 700px;
+
+    margin: auto;
+
+    font-size: 19px;
+
+    color: #665b53;
+
+}
+
+
+/* MENU */
+
+.menu-section {
+
+    background: #eee6da;
+
+}
+
+.menu {
+
+    max-width: 850px;
+
+    margin: auto;
+
+}
+
+.menu-item {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 30px;
+
+    padding: 30px 0;
+
+    border-bottom: 1px solid #d5c9ba;
+
+    text-align: left;
+
+}
+
+.menu-item h3 {
+
+    font-size: 23px;
+
+    margin-bottom: 7px;
+
+}
+
+.menu-item p {
+
+    color: #766b62;
+
+}
+
+.menu-item strong {
+
+    color: #a33d2f;
+
+    white-space: nowrap;
+
+    font-family: Arial, sans-serif;
+
+}
+
+
+/* GALLERY */
+
+.gallery {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px;
+
+}
+
+.gallery img {
+
+    width: 100%;
+
+    height: 420px;
+
+    object-fit: cover;
+
+    border-radius: 3px;
+
+    transition: 0.4s;
+
+}
+
+.gallery img:hover {
+
+    transform: scale(1.03);
+
+}
+
+
+/* CONTACT */
+
+.contact {
+
+    background: #2c241f;
+
+    color: white;
+
+}
+
+.contact .section-label {
+
+    color: #d49a8f;
+
+}
+
+.contact p {
+
+    margin: 8px;
+
+    color: #ddd;
+
+}
+
+
+/* FOOTER */
+
+footer {
+
+    padding: 30px;
+
+    text-align: center;
+
+    background: #1e1916;
+
+    color: #888;
+
+    font-family: Arial, sans-serif;
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    header {
+
+        padding: 18px 5%;
+
+    }
+
+    header h2 {
+
+        font-size: 16px;
+
+    }
+
+    nav {
+
+        gap: 9px;
+
+    }
+
+    nav a {
+
+        font-size: 11px;
+
+    }
+
+    .hero {
+
+        padding: 120px 7%;
+
+    }
+
+    .hero h1 {
+
+        font-size: 52px;
+
+    }
+
+    section {
+
+        padding: 80px 7%;
+
+    }
+
+    section h2 {
+
+        font-size: 35px;
+
+    }
+
+    .menu-item {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+    .gallery {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .gallery img {
+
+        height: 330px;
+
+    }
+
+}
